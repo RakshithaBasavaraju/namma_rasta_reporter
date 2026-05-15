@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616392568093",
+    "project_id": "nammaraste-fc511",
+    "storage_bucket": "nammaraste-fc511.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616392568093:android:40f5e0927bf1d64c3605f4",
+        "android_client_info": {
+          "package_name": "com.example.nammarastereporter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnGL4U0TklHkHHl4J1bno-2fhW7ZNiBJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
